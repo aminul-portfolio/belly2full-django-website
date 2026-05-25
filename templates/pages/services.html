@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Services | Belly 2 Full{% endblock %}
+{% block content %}
+<section class="page-hero" aria-label="Services page header">
+      <h1>Our Services</h1>
+      <p>From family meals to large-scale Caribbean event catering</p>
+    </section>
+
+    <section class="section services-section">
+      <div class="inner">
+        <div class="text-center" style="margin-bottom:3rem">
+          <span class="section-tag">What We Offer</span>
+          <h2 class="section-title">Bringing Caribbean flavour to every occasion</h2>
+          <p class="section-sub">Whether it is an intimate family gathering or a large corporate event, Belly 2 Full delivers an authentic Caribbean experience every time.</p>
+        </div>
+        <div class="services-page-grid">
+          <div class="service-page-card">
+            <div class="service-page-icon" aria-hidden="true"><i class="fa-solid fa-utensils"></i></div>
+            <div>
+              <h3>Event Catering</h3>
+              <p>A delightful Caribbean food experience for birthdays, anniversaries, community events, and special occasions of any scale. We handle the food so you can focus on enjoying your event.</p>
+            </div>
+          </div>
+          <div class="service-page-card">
+            <div class="service-page-icon" aria-hidden="true"><i class="fa-solid fa-bowl-food"></i></div>
+            <div>
+              <h3>Full Buffet</h3>
+              <p>A vibrant, generously stocked buffet with a wide variety of Caribbean dishes, fresh sides, seafood options, and family favourites &mdash; perfect for large groups who want choice and variety.</p>
+            </div>
+          </div>
+          <div class="service-page-card">
+            <div class="service-page-icon" aria-hidden="true"><i class="fa-solid fa-clipboard-list"></i></div>
+            <div>
+              <h3>Private Orders</h3>
+              <p>Bespoke food orders tailored to your needs. Ideal for office lunches, group meals, house parties, or any occasion where you want the best Caribbean food delivered to you.</p>
+            </div>
+          </div>
+          <div class="service-page-card">
+            <div class="service-page-icon" aria-hidden="true"><i class="fa-solid fa-people-group"></i></div>
+            <div>
+              <h3>Family Meals</h3>
+              <p>Generous sharing portions designed for families and relaxed group dining. Bring everyone together over authentic Caribbean food that everyone will love.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-cta" aria-label="Catering enquiry">
+      <div class="inner">
+        <h2>Ready to Book Your Event?</h2>
+        <p>Contact us today to discuss your catering requirements. We would love to be part of your special occasion.</p>
+        <div class="cta-actions" style="justify-content:center">
+          <a class="btn btn-primary" href="{% url 'core:contact' %}">Enquire About Catering</a>
+          <a class="btn btn-secondary" href="tel:07956466510"><i class="fa-solid fa-phone" aria-hidden="true"></i> 07956 466 510</a>
+        </div>
+      </div>
+    </section>
+{% endblock %}

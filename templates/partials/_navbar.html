@@ -1,0 +1,41 @@
+<header class="site-header">
+  <nav class="navbar" aria-label="Main navigation">
+    <a class="brand" href="{% url 'core:home' %}" aria-label="Belly 2 Full - go to homepage">
+      <span class="brand-name">Belly 2 Full</span>
+      <small>Caribbean Fusion &amp; Soul Food</small>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
+      <i class="fa-solid fa-bars" aria-hidden="true"></i>
+    </button>
+    <ul class="nav-links" role="list">
+      <li><a data-path="/" href="{% url 'core:home' %}">Home</a></li>
+
+      <li class="nav-dropdown">
+        <button class="nav-dropdown-toggle" type="button" id="nav-explore-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="nav-explore-menu">
+          Explore <i class="fa-solid fa-chevron-down nav-chevron" aria-hidden="true"></i>
+        </button>
+        <ul class="nav-dropdown-menu" id="nav-explore-menu" role="list">
+          <li><a data-path="/about/" href="{% url 'core:about' %}">About Us</a></li>
+          <li><a data-path="/menu/" href="{% url 'core:menu' %}">Food Menu</a></li>
+          <li><a data-path="/drinks/" href="{% url 'core:drinks' %}">Drinks</a></li>
+          <li><a data-path="/services/" href="{% url 'core:services' %}">Services</a></li>
+          <li><a data-path="/testimonials/" href="{% url 'core:testimonials' %}">Testimonials</a></li>
+        </ul>
+      </li>
+
+      <li class="nav-dropdown">
+        <button class="nav-dropdown-toggle" type="button" id="nav-digital-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="nav-digital-menu">
+          Digital <i class="fa-solid fa-chevron-down nav-chevron" aria-hidden="true"></i>
+        </button>
+        <ul class="nav-dropdown-menu" id="nav-digital-menu" role="list">
+          <li><a data-path="/campaign/" href="{% url 'core:campaign' %}">Campaign</a></li>
+          <li><a data-path="/blog/" href="{% url 'core:blog' %}">Blog</a></li>
+          <li><a data-path="/shop/" href="{% url 'core:shop' %}">Shop</a></li>
+        </ul>
+      </li>
+
+      <li><a data-path="/contact/" href="{% url 'core:contact' %}">Contact</a></li>
+    </ul>
+    <a class="order-btn" href="{% url 'core:campaign' %}">Join Campaign</a>
+  </nav>
+</header>

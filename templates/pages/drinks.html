@@ -1,0 +1,138 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Drinks | Belly 2 Full{% endblock %}
+{% block meta_description %}Drinks menu at Belly 2 Full - Caribbean punches, cocktails, slushies, and wines in Wood Green, London.{% endblock %}
+{% block content %}
+
+<section class="page-hero page-hero-drinks" aria-label="Drinks page header">
+  <h1>Drinks Menu</h1>
+  <p>Caribbean punches, tropical slushies, handcrafted cocktails, and chilled wines</p>
+</section>
+
+<section class="section drinks-signature" aria-label="Signature drink feature">
+  <div class="inner">
+    <div class="drinks-feature drinks-feature-premium">
+      <div class="drinks-feature-media">
+        <img src="{% static 'images/drink-fruit-punch.jpg' %}" alt="Tropical fruit punch with pineapple, mint, and citrus garnish" loading="lazy">
+        <span class="drinks-feature-badge">House Favourite</span>
+      </div>
+      <div class="drinks-feature-copy">
+        <span class="section-tag">Signature Sip</span>
+        <h2 class="section-title">Tropical Fruit Punch</h2>
+        <p class="section-sub drinks-feature-lead">Our signature Caribbean fruit punch balances sweet tropical fruit, fresh citrus, and a cooling finish - crafted to pair beautifully with jerk chicken, curry goat, and sharing platters.</p>
+        <ul class="drinks-feature-points" aria-label="Signature drink highlights">
+          <li><i class="fa-solid fa-leaf" aria-hidden="true"></i> Fresh fruit blend</li>
+          <li><i class="fa-solid fa-mug-saucer" aria-hidden="true"></i> From &pound;3.00</li>
+          <li><i class="fa-solid fa-users" aria-hidden="true"></i> Ideal for groups and events</li>
+        </ul>
+        <a class="btn btn-dark" href="{% url 'core:contact' %}?interest=menu">Order Drinks with Food</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section drinks-menu-section" aria-label="Premium drinks menu">
+  <div class="inner">
+    <div class="text-center drinks-menu-intro">
+      <span class="section-tag">What We Serve</span>
+      <h2 class="section-title">Raise a glass</h2>
+      <p class="section-sub">From tropical punches and slushies to handcrafted cocktails and chilled wines - every pour is served with the same warmth as our kitchen.</p>
+    </div>
+
+    <div class="drinks-grid drinks-grid-premium">
+
+      <article class="drink-card drink-card-premium">
+        <div class="drink-card-head">
+          <div class="drink-card-icon" aria-hidden="true"><i class="fa-solid fa-glass-water"></i></div>
+          <span class="drink-card-label">Refreshers</span>
+        </div>
+        <h3>Soft Drinks</h3>
+        <ul class="drink-list" aria-label="Soft drinks">
+          <li><span>Slushies Small</span><span class="d-price">&pound;4.00</span></li>
+          <li><span>Slushies Large</span><span class="d-price">&pound;6.00</span></li>
+          <li><span>Juice</span><span class="d-price">&pound;1.50</span></li>
+          <li><span>Water</span><span class="d-price">&pound;1.50</span></li>
+          <li><span>Supermalt</span><span class="d-price">&pound;3.00</span></li>
+          <li><span>Ginger Beer</span><span class="d-price">&pound;2.50</span></li>
+          <li><span>Coke / Fanta / Sprite</span><span class="d-price">&pound;2.00</span></li>
+        </ul>
+        <p class="drink-card-note"><em>Slushie flavours: Pineapple, Strawberry, Peach, Lychee, Watermelon, Blue Raspberry, Cherry, Passion Fruit</em></p>
+      </article>
+
+      <article class="drink-card drink-card-premium drink-card-featured">
+        <div class="drink-card-head">
+          <div class="drink-card-icon" aria-hidden="true"><i class="fa-solid fa-mug-hot"></i></div>
+          <span class="drink-card-label">Signature</span>
+        </div>
+        <h3>Caribbean Punches</h3>
+        <ul class="drink-list" aria-label="Caribbean punches">
+          <li><span>Fruit Punch</span><span class="d-price">&pound;3.00</span></li>
+          <li><span>Guinness Punch</span><span class="d-price">&pound;4.00</span></li>
+          <li><span>Carrot Punch</span><span class="d-price">&pound;3.00</span></li>
+          <li><span>Pineapple Punch</span><span class="d-price">&pound;4.00</span></li>
+          <li><span>Rum Punch</span><span class="d-price">&pound;4.00</span></li>
+          <li><span>Sour Sop Punch</span><span class="d-price">&pound;3.50</span></li>
+          <li><span>Apple &amp; Elderflower</span><span class="d-price">&pound;1.50</span></li>
+        </ul>
+      </article>
+
+      <article class="drink-card drink-card-premium">
+        <div class="drink-card-head">
+          <div class="drink-card-icon" aria-hidden="true"><i class="fa-solid fa-martini-glass"></i></div>
+          <span class="drink-card-label">Premium</span>
+        </div>
+        <h3>Cocktails</h3>
+        <ul class="drink-list" aria-label="Cocktails">
+          <li><span>Spicy Margarita</span><span class="d-price">&pound;13.00</span></li>
+          <li><span>Lush Strawberry Daiquiri</span><span class="d-price">&pound;14.00</span></li>
+          <li><span>Exotic Pina Colada</span><span class="d-price">&pound;14.00</span></li>
+          <li><span>Sex on the Beach</span><span class="d-price">&pound;14.00</span></li>
+          <li><span>Pornstar Martini</span><span class="d-price">&pound;14.00</span></li>
+          <li><span>Watermelon Lychee</span><span class="d-price">&pound;12.00</span></li>
+        </ul>
+      </article>
+
+      <article class="drink-card drink-card-premium">
+        <div class="drink-card-head">
+          <div class="drink-card-icon" aria-hidden="true"><i class="fa-solid fa-wine-glass"></i></div>
+          <span class="drink-card-label">Evening</span>
+        </div>
+        <h3>Alcohol</h3>
+        <ul class="drink-list" aria-label="Alcohol">
+          <li><span>Red Wine</span><span class="d-price">&pound;4.50</span></li>
+          <li><span>White Wine</span><span class="d-price">&pound;4.50</span></li>
+          <li><span>Beer</span><span class="d-price">&pound;3.50</span></li>
+          <li><span>Prosecco</span><span class="d-price">&pound;5.00</span></li>
+        </ul>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="promo-strip drinks-pairings-strip" aria-label="Perfect pairings promotion">
+  <div class="inner promo-strip-inner">
+    <div class="promo-strip-copy">
+      <span class="promo-badge"><i class="fa-solid fa-utensils" aria-hidden="true"></i> Perfect Pairings</span>
+      <h2>Match your drink to the menu</h2>
+      <p>Fruit punch with jerk chicken, rum punch with curry goat, or prosecco with sharing trays - ask us for pairing suggestions when you order.</p>
+    </div>
+    <div class="promo-strip-actions">
+      <a class="btn btn-primary" href="{% url 'core:menu' %}">View Food Menu</a>
+      <a class="btn btn-secondary" href="{% url 'core:contact' %}?interest=menu">Ask for Pairings</a>
+    </div>
+  </div>
+</section>
+
+<section class="cta-banner drinks-cta" aria-label="Drinks enquiry call to action">
+  <div class="inner">
+    <h2>Planning drinks for an event?</h2>
+    <p>Tell us your guest numbers and menu choices - we will help you build a drinks package for dine-in, takeaway, or catering.</p>
+    <div class="cta-actions">
+      <a class="btn btn-primary" href="{% url 'core:contact' %}?interest=catering">Enquire About Catering</a>
+      <a class="btn btn-secondary" href="tel:07956466510"><i class="fa-solid fa-phone" aria-hidden="true"></i> 07956 466 510</a>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

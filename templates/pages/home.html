@@ -1,0 +1,262 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Home | Belly 2 Full{% endblock %}
+{% block content %}
+<!-- HERO -->
+    <section class="hero" aria-label="Welcome to Belly 2 Full">
+      <div class="hero-content">
+        <span class="hero-eyebrow">Wood Green, London &mdash; Est. 2024</span>
+        <h1>Authentic Caribbean<em>Fusion &amp; Soul Food</em></h1>
+        <p class="hero-sub">Bold flavours, fresh ingredients, and warm hospitality. Every meal crafted with love and served with a smile.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="{% url 'core:menu' %}">View Our Menu</a>
+          <a class="btn btn-secondary" href="{% url 'core:contact' %}">Order &amp; Enquire</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo-strip" aria-label="Family Flavour Weekend campaign promotion">
+      <div class="inner promo-strip-inner">
+        <div class="promo-strip-copy">
+          <span class="promo-badge"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i> Limited Campaign Offer</span>
+          <h2>Family Flavour Weekend</h2>
+          <p>Join our digital campaign for Caribbean sharing trays, meal boxes, and event catering enquiries.</p>
+        </div>
+        <div class="promo-strip-actions">
+          <a class="btn btn-primary" href="{% url 'core:campaign' %}">View Campaign</a>
+          <a class="btn btn-secondary" href="{% url 'core:contact' %}?interest=campaign">Sign Up Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURE BAND -->
+    <section class="feature-band" aria-label="Why choose Belly 2 Full">
+      <div class="inner">
+        <article class="feature-item">
+          <div class="feature-icon" aria-hidden="true"><i class="fa-solid fa-utensils"></i></div>
+          <h3>Delicious Food</h3>
+          <p>Authentic Caribbean meals made with quality ingredients and natural seasonings every day.</p>
+        </article>
+        <article class="feature-item">
+          <div class="feature-icon" aria-hidden="true"><i class="fa-solid fa-champagne-glasses"></i></div>
+          <h3>Event Catering</h3>
+          <p>Caribbean food for birthdays, community gatherings, and large or small celebrations.</p>
+        </article>
+        <article class="feature-item">
+          <div class="feature-icon" aria-hidden="true"><i class="fa-solid fa-star"></i></div>
+          <h3>Great Atmosphere</h3>
+          <p>Generous portions in a warm, lively setting that always feels like coming home.</p>
+        </article>
+        <article class="feature-item">
+          <div class="feature-icon" aria-hidden="true"><i class="fa-solid fa-seedling"></i></div>
+          <h3>Top Quality</h3>
+          <p>Freshly prepared daily with natural herbs, bold spices, and absolutely no MSG.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT PREVIEW -->
+    <section class="section about-preview" aria-label="About Belly 2 Full">
+      <div class="inner about-split">
+        <div>
+          <img class="about-img"
+               src="{% static 'images/hero-caribbean-platter.jpg' %}"
+               alt="A vibrant Caribbean food spread with rice and peas, grilled chicken, plantain, and fresh salad"
+               loading="lazy">
+        </div>
+        <div>
+          <span class="section-tag">About Us</span>
+          <h2 class="section-title">Making delicious food since 2024</h2>
+          <p class="section-sub">Belly 2 Full brings authentic Caribbean fusion and soul food to Wood Green, London. Traditional recipes, fresh seafood, natural seasonings &mdash; and generous portions every time.</p>
+          <div class="about-stats">
+            <div class="stat-box"><strong>1K+</strong><span>Happy Customers</span></div>
+            <div class="stat-box"><strong>50+</strong><span>Menu Items</span></div>
+            <div class="stat-box"><strong>5&#9733;</strong><span>Customer Rating</span></div>
+            <div class="stat-box"><strong>100%</strong><span>Fresh Prep Daily</span></div>
+          </div>
+          <a class="btn btn-outline" href="{% url 'core:about' %}" style="margin-top:1.75rem">Our Story &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU PREVIEW -->
+    <section class="section menu-preview" aria-label="Menu highlights">
+      <div class="inner">
+        <div class="text-center">
+          <span class="section-tag">Our Menu</span>
+          <h2 class="section-title">Something for everyone</h2>
+          <p class="section-sub">From crispy starters to hearty Caribbean mains, cooling cocktails to kids&#8217; favourites &mdash; there&#8217;s always something to love.</p>
+        </div>
+        <div class="preview-grid">
+          <a class="preview-card" href="{% url 'core:menu' %}" aria-label="View starters menu">
+            <img src="{% static 'images/menu-crispy-calamari.jpg' %}"
+                 alt="Crispy calamari and tempura prawn starters" loading="lazy">
+            <div class="preview-card-body">
+              <h3>Starters &amp; Snacks</h3>
+              <p>Crispy calamari, tempura prawns, spring rolls, and prawn skewers from &pound;3.</p>
+              <span class="preview-link">View Starters <i class="fa-solid fa-arrow-right fa-xs" aria-hidden="true"></i></span>
+            </div>
+          </a>
+          <a class="preview-card" href="{% url 'core:menu' %}" aria-label="View main meals menu">
+            <img src="{% static 'images/menu-jerk-chicken.jpg' %}"
+                 alt="Jerk chicken with rice and peas and plantain - a Caribbean main meal" loading="lazy">
+            <div class="preview-card-body">
+              <h3>Caribbean Main Meals</h3>
+              <p>Oxtail, curried goat, jerk chicken, salmon &amp; prawns and more from &pound;8.50.</p>
+              <span class="preview-link">View Meals <i class="fa-solid fa-arrow-right fa-xs" aria-hidden="true"></i></span>
+            </div>
+          </a>
+          <a class="preview-card" href="{% url 'core:drinks' %}" aria-label="View drinks menu">
+            <img src="{% static 'images/drink-fruit-punch.jpg' %}"
+                 alt="Colourful tropical cocktails and punches" loading="lazy">
+            <div class="preview-card-body">
+              <h3>Drinks &amp; Cocktails</h3>
+              <p>Punches, cocktails, slushies, soft drinks, and prosecco from &pound;1.50.</p>
+              <span class="preview-link">View Drinks <i class="fa-solid fa-arrow-right fa-xs" aria-hidden="true"></i></span>
+            </div>
+          </a>
+        </div>
+        <p style="text-align:center;margin-top:2.5rem">
+          <a class="btn btn-dark" href="{% url 'core:menu' %}">View Full Menu</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- SERVICES PREVIEW -->
+    <section class="section services-preview" aria-label="Our services">
+      <div class="inner">
+        <div class="text-center">
+          <span class="section-tag">What We Offer</span>
+          <h2 class="section-title">Services built around you</h2>
+          <p class="section-sub">From private dining to large-scale event catering, Belly 2 Full has you covered.</p>
+        </div>
+        <div class="services-grid-4">
+          <div class="service-card">
+            <div class="service-icon" aria-hidden="true"><i class="fa-solid fa-utensils"></i></div>
+            <h3>Event Catering</h3>
+            <p>Caribbean food for birthdays, community events, and special occasions of any size.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon" aria-hidden="true"><i class="fa-solid fa-bowl-food"></i></div>
+            <h3>Full Buffet</h3>
+            <p>A vibrant spread of Caribbean dishes, sides, and seafood for groups and gatherings.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon" aria-hidden="true"><i class="fa-solid fa-clipboard-list"></i></div>
+            <h3>Private Orders</h3>
+            <p>Bespoke food orders for parties, office lunches, or group meals &mdash; arranged on request.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon" aria-hidden="true"><i class="fa-solid fa-people-group"></i></div>
+            <h3>Family Meals</h3>
+            <p>Generous sharing portions ideal for families and relaxed group dining experiences.</p>
+          </div>
+        </div>
+        <p style="text-align:center;margin-top:2.5rem">
+          <a class="btn btn-secondary" href="{% url 'core:services' %}">Learn More About Our Services</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS PREVIEW -->
+    <section class="section testimonials-preview" aria-label="Customer reviews">
+      <div class="inner">
+        <div class="text-center">
+          <span class="section-tag">Testimonials</span>
+          <h2 class="section-title" style="color:var(--green-dark)">What our customers say</h2>
+          <p class="section-sub">Real words from people who have experienced the warmth and flavour of Belly 2 Full.</p>
+        </div>
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="quote">&ldquo;The flavours were incredible, and the atmosphere was warm, inviting, and lively. Hands-down the best Caribbean food in London.&rdquo;</p>
+            <div class="reviewer">
+              <div class="avatar" aria-hidden="true">A</div>
+              <div class="reviewer-info">
+                <strong>Alex M.</strong>
+                <span>Regular customer</span>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="quote">&ldquo;Every dish was a delightful surprise, bursting with authenticity and bold Caribbean flavour. The jerk chicken is incredible.&rdquo;</p>
+            <div class="reviewer">
+              <div class="avatar" aria-hidden="true">J</div>
+              <div class="reviewer-info">
+                <strong>John K.</strong>
+                <span>Event customer</span>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="quote">&ldquo;Belly 2 Full catered our family reunion and it was perfect. Generous portions, fresh ingredients, and amazing service throughout.&rdquo;</p>
+            <div class="reviewer">
+              <div class="avatar" aria-hidden="true">M</div>
+              <div class="reviewer-info">
+                <strong>Maria T.</strong>
+                <span>Catering customer</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p style="text-align:center;margin-top:2.5rem">
+          <a class="btn btn-outline" href="{% url 'core:testimonials' %}">Read All Reviews</a>
+        </p>
+      </div>
+    </section>
+
+
+    <section class="section digital-business-preview" aria-label="Digital business features">
+      <div class="inner">
+        <div class="text-center">
+          <span class="section-tag">Digital Business Platform</span>
+          <h2 class="section-title">Campaign, content, and mock ecommerce evidence</h2>
+          <p class="section-sub">This live platform supports the customer journey from awareness to campaign sign-up, menu exploration, and mock ecommerce enquiry.</p>
+        </div>
+        <div class="preview-grid">
+          <a class="preview-card" href="{% url 'core:campaign' %}" aria-label="View campaign landing page">
+            <img src="{% static 'images/campaign-family-flavour-weekend.jpg' %}" alt="Family Flavour Weekend campaign - Caribbean feast on a rustic table">
+            <div class="preview-card-body">
+              <h3>Launch Campaign</h3>
+              <p>A dedicated landing page for the Belly 2 Full digital campaign and lead capture journey.</p>
+              <span class="preview-link">Join Campaign <i class="fa-solid fa-arrow-right fa-xs" aria-hidden="true"></i></span>
+            </div>
+          </a>
+          <a class="preview-card" href="{% url 'core:shop' %}" aria-label="View shop page">
+            <img src="{% static 'images/shop-jerk-chicken-box.jpg' %}" alt="Jerk chicken meal box - mock ecommerce product">
+            <div class="preview-card-body">
+              <h3>Mock Shop</h3>
+              <p>Product-style meal boxes and catering packages with prices and enquiry buttons.</p>
+              <span class="preview-link">View Shop <i class="fa-solid fa-arrow-right fa-xs" aria-hidden="true"></i></span>
+            </div>
+          </a>
+          <a class="preview-card" href="{% url 'core:blog' %}" aria-label="View blog content">
+            <img src="{% static 'images/blog-caribbean-soul-food.jpg' %}" alt="Caribbean soul food blog and content marketing">
+            <div class="preview-card-body">
+              <h3>Blog Content</h3>
+              <p>Marketing content supporting the customer journey and campaign awareness stage.</p>
+              <span class="preview-link">Read Content <i class="fa-solid fa-arrow-right fa-xs" aria-hidden="true"></i></span>
+            </div>
+          </a>
+        </div>
+        <p class="text-center" style="margin-top:2.5rem">
+          <a class="btn btn-dark" href="{% url 'core:campaign' %}">Join Launch Campaign</a>
+          <a class="btn btn-outline" href="{% url 'core:shop' %}" style="margin-left:.75rem">View Mock Shop</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner" aria-label="Contact us">
+      <div class="inner">
+        <h2>Ready to Order or Book Catering?</h2>
+        <p>Get in touch with us today &mdash; we&rsquo;d love to serve you something special.</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="{% url 'core:contact' %}">Contact Us</a>
+          <a class="btn btn-secondary" href="tel:07956466510"><i class="fa-solid fa-phone" aria-hidden="true"></i> 07956 466 510</a>
+        </div>
+      </div>
+    </section>
+{% endblock %}

@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Testimonials | Belly 2 Full{% endblock %}
+{% block content %}
+<section class="page-hero" aria-label="Testimonials page header">
+      <h1>Customer Testimonials</h1>
+      <p>Real words from people who have experienced the warmth and flavour of Belly 2 Full</p>
+    </section>
+
+    <!-- TRUST BAR -->
+    <div class="trust-bar" aria-label="Key facts">
+      <div class="trust-items">
+        <div class="trust-item"><i class="fa-solid fa-users" aria-hidden="true"></i><strong>1,000+</strong><span>Happy Customers</span></div>
+        <div class="trust-item"><i class="fa-solid fa-star" aria-hidden="true"></i><strong>5&#9733; Rated</strong><span>Customer Reviews</span></div>
+        <div class="trust-item"><i class="fa-solid fa-champagne-glasses" aria-hidden="true"></i><strong>50+</strong><span>Events Catered</span></div>
+        <div class="trust-item"><i class="fa-solid fa-seedling" aria-hidden="true"></i><strong>100%</strong><span>Fresh Every Day</span></div>
+      </div>
+    </div>
+
+    <section class="section testimonials-page">
+      <div class="inner">
+        <div class="text-center" style="margin-bottom:2.5rem">
+          <span class="section-tag">Reviews</span>
+          <h2 class="section-title">What our customers say</h2>
+        </div>
+        <div class="testimonials-page-grid">
+          <article class="testimonial-page-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="quote">&ldquo;The flavours were incredible, and the atmosphere was warm, inviting, and lively. Hands-down the best Caribbean food in London. I keep coming back every week.&rdquo;</p>
+            <div class="reviewer">
+              <div class="avatar" aria-hidden="true">A</div>
+              <div class="reviewer-info"><strong>Alex M.</strong><span>Regular customer &mdash; Dine-in</span></div>
+            </div>
+          </article>
+          <article class="testimonial-page-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="quote">&ldquo;Every dish was a delightful surprise &mdash; bursting with authenticity and bold Caribbean flavour. The jerk chicken is absolutely incredible. I cannot recommend them enough.&rdquo;</p>
+            <div class="reviewer">
+              <div class="avatar" aria-hidden="true">J</div>
+              <div class="reviewer-info"><strong>John K.</strong><span>Event customer &mdash; Birthday catering</span></div>
+            </div>
+          </article>
+          <article class="testimonial-page-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="quote">&ldquo;Belly 2 Full catered our family reunion and it was perfect. Generous portions, fresh ingredients, beautifully presented food, and amazing service from start to finish.&rdquo;</p>
+            <div class="reviewer">
+              <div class="avatar" aria-hidden="true">M</div>
+              <div class="reviewer-info"><strong>Maria T.</strong><span>Catering customer &mdash; Family reunion</span></div>
+            </div>
+          </article>
+          <article class="testimonial-page-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="quote">&ldquo;We hired Belly 2 Full for a community event and they delivered beyond our expectations. The curried goat and oxtail were especially popular. We will definitely use them again.&rdquo;</p>
+            <div class="reviewer">
+              <div class="avatar" aria-hidden="true">D</div>
+              <div class="reviewer-info"><strong>David O.</strong><span>Community event organiser</span></div>
+            </div>
+          </article>
+          <article class="testimonial-page-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="quote">&ldquo;Such a gem! The food is always fresh, the service is friendly, and the portions are incredibly generous. The plantain and jerk chicken together is a must-have combination.&rdquo;</p>
+            <div class="reviewer">
+              <div class="avatar" aria-hidden="true">S</div>
+              <div class="reviewer-info"><strong>Sandra W.</strong><span>Regular customer &mdash; Takeaway</span></div>
+            </div>
+          </article>
+          <article class="testimonial-page-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="quote">&ldquo;Absolutely fantastic Caribbean food. The cocktails are brilliant too. We celebrated my partner's birthday here and everyone left happy, full, and already planning their next visit.&rdquo;</p>
+            <div class="reviewer">
+              <div class="avatar" aria-hidden="true">R</div>
+              <div class="reviewer-info"><strong>Rachel P.</strong><span>Birthday celebration &mdash; Group booking</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner" aria-label="Come and visit us">
+      <div class="inner">
+        <h2>Experience It for Yourself</h2>
+        <p>Come and taste the flavours that keep our customers coming back. We look forward to welcoming you.</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="{% url 'core:contact' %}">Book or Enquire</a>
+          <a class="btn btn-secondary" href="{% url 'core:menu' %}">View the Menu</a>
+        </div>
+      </div>
+    </section>
+{% endblock %}

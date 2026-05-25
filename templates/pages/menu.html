@@ -1,0 +1,173 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Menu | Belly 2 Full{% endblock %}
+
+{% block content %}
+
+<section class="page-hero" aria-label="Menu page header">
+  <h1>Our Menu</h1>
+  <p>Explore authentic Caribbean Fusion & Soul Food dishes, prepared with bold seasoning, fresh ingredients, and warm Belly 2 Full flavour.</p>
+</section>
+
+<section class="section menu-section" aria-label="Belly 2 Full menu items">
+  <div class="inner">
+
+    <div class="text-center">
+      <span class="section-tag">Fresh - Flavourful - Caribbean Inspired</span>
+      <h2 class="section-title">Signature Dishes</h2>
+      <p class="section-sub">
+        Choose from hearty mains, crispy starters, comforting sides, and Caribbean favourites.
+      </p>
+    </div>
+
+    <div class="menu-tabs" role="tablist" aria-label="Menu category filters">
+      <button class="tab-btn active" type="button" data-filter="all" aria-selected="true">All</button>
+      <button class="tab-btn" type="button" data-filter="starters" aria-selected="false">Starters</button>
+      <button class="tab-btn" type="button" data-filter="meals" aria-selected="false">Meals</button>
+      <button class="tab-btn" type="button" data-filter="sides" aria-selected="false">Sides</button>
+      <button class="tab-btn" type="button" data-filter="patties" aria-selected="false">Patties</button>
+      <button class="tab-btn" type="button" data-filter="soups" aria-selected="false">Soups</button>
+    </div>
+
+    <div class="menu-grid">
+
+      <!-- Crispy Calamari -->
+      <article class="menu-item" data-category="starters">
+        <img
+          src="{% static 'images/menu-crispy-calamari.jpg' %}"
+          alt="Crispy golden calamari rings served with lime wedges, fresh herbs, and a creamy dipping sauce."
+        >
+        <div class="menu-item-body">
+          <span class="mini-badge">Starter</span>
+          <h3>Crispy Calamari</h3>
+          <p>
+            Crispy golden calamari rings served with lime wedges, fresh herbs, and a creamy dipping sauce.
+          </p>
+          <div class="menu-item-footer">
+            <span class="price">£5.50</span>
+            <a class="small-btn" href="{% url 'core:contact' %}">Enquire</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Jerk Chicken -->
+      <article class="menu-item" data-category="meals">
+        <img
+          src="{% static 'images/menu-jerk-chicken.jpg' %}"
+          alt="Chargrilled jerk chicken served with rice and peas, fried plantain, fresh salad, and colourful garnish."
+        >
+        <div class="menu-item-body">
+          <span class="mini-badge">Main Meal</span>
+          <h3>Jerk Chicken</h3>
+          <p>
+            Chargrilled jerk chicken served with rice and peas, fried plantain, fresh salad, and colourful garnish.
+          </p>
+          <div class="menu-item-footer">
+            <span class="price">£8.50</span>
+            <a class="small-btn" href="{% url 'core:contact' %}">Enquire</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Curry Goat -->
+      <article class="menu-item" data-category="meals">
+        <img
+          src="{% static 'images/menu-curry-goat.jpg' %}"
+          alt="Tender curry goat pieces in a rich Caribbean spiced gravy served with fluffy white rice and fresh garnish."
+        >
+        <div class="menu-item-body">
+          <span class="mini-badge">Main Meal</span>
+          <h3>Curry Goat</h3>
+          <p>
+            Tender curry goat pieces cooked in a rich Caribbean spiced gravy, served with fluffy white rice and fresh garnish.
+          </p>
+          <div class="menu-item-footer">
+            <span class="price">£10.00</span>
+            <a class="small-btn" href="{% url 'core:contact' %}">Enquire</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Fried Plantain -->
+      <article class="menu-item" data-category="sides">
+        <img
+          src="{% static 'images/menu-fried-plantain.jpg' %}"
+          alt="Golden caramelised fried plantain slices served as a sweet and savoury Caribbean side dish."
+        >
+        <div class="menu-item-body">
+          <span class="mini-badge">Side</span>
+          <h3>Fried Plantain</h3>
+          <p>
+            Golden caramelised fried plantain slices with a crisp exterior and soft sweet centre.
+          </p>
+          <div class="menu-item-footer">
+            <span class="price">£3.50</span>
+            <a class="small-btn" href="{% url 'core:contact' %}">Enquire</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Beef Patty -->
+      <article class="menu-item" data-category="patties">
+        <img
+          src="{% static 'images/menu-beef-patty.jpg' %}"
+          alt="Flaky golden Caribbean beef patties filled with seasoned minced beef and spices."
+        >
+        <div class="menu-item-body">
+          <span class="mini-badge">Patty</span>
+          <h3>Beef Patty</h3>
+          <p>
+            Flaky golden Caribbean pastry filled with seasoned minced beef and warm island spices.
+          </p>
+          <div class="menu-item-footer">
+            <span class="price">£3.00</span>
+            <a class="small-btn" href="{% url 'core:contact' %}">Enquire</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Caribbean Soup -->
+      <article class="menu-item" data-category="soups">
+        <img
+          src="{% static 'images/menu-caribbean-soup.jpg' %}"
+          alt="A hearty Caribbean soup with tender meat, corn, yam, dumplings, herbs, and a rich golden broth."
+        >
+        <div class="menu-item-body">
+          <span class="mini-badge">Soup</span>
+          <h3>Caribbean Soup</h3>
+          <p>
+            A hearty Caribbean soup with tender meat, corn, yam, dumplings, herbs, and a rich golden broth.
+          </p>
+          <div class="menu-item-footer">
+            <span class="price">£4.50</span>
+            <a class="small-btn" href="{% url 'core:contact' %}">Enquire</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="menu-note">
+      <p>
+        <strong>Allergen note:</strong> Please contact us before ordering if you have allergies or dietary requirements.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section cta-section" aria-label="Menu call to action">
+  <div class="inner cta-box">
+    <div>
+      <span class="section-tag">Ready to order?</span>
+      <h2>Send us your menu enquiry</h2>
+      <p>
+        Use the contact form to ask about meals, catering, family trays, or private orders.
+      </p>
+    </div>
+    <a class="btn btn-primary" href="{% url 'core:contact' %}">Contact Us</a>
+  </div>
+</section>
+
+{% endblock %}

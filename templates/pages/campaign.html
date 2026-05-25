@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Campaign | Belly 2 Full{% endblock %}
+{% block content %}
+<section class="hero campaign-hero" aria-label="Belly 2 Full launch campaign">
+  <div class="hero-content campaign-content">
+    <span class="hero-eyebrow">Launch Campaign - Wood Green</span>
+    <h1>Bring Caribbean flavour to your next gathering<em>Join the Belly 2 Full campaign</em></h1>
+    <p class="hero-sub">A dedicated landing page connecting social media activity to menu discovery, service enquiries, and customer lead capture.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{% url 'core:contact' %}?interest=campaign">Join the Campaign</a>
+      <a class="btn btn-secondary" href="{% url 'core:shop' %}">View Mock Shop</a>
+    </div>
+  </div>
+</section>
+
+<section class="section services-preview">
+  <div class="inner">
+    <div class="text-center">
+      <span class="section-tag">Campaign Offer</span>
+      <h2 class="section-title">Family Flavour Weekend</h2>
+      <p class="section-sub">A mock e-marketing campaign designed to drive awareness, enquiries, and repeat visits.</p>
+    </div>
+    <div class="campaign-offer-grid">
+      <div class="campaign-visual">
+        <img src="{% static 'images/campaign-family-flavour-weekend.jpg' %}" alt="Family Flavour Weekend campaign - Caribbean feast on a rustic table">
+      </div>
+      <div class="campaign-offer-card">
+        <h3>Campaign landing page flow</h3>
+        <ol class="journey-list">
+          <li>Social media post creates awareness.</li>
+          <li>Visitor lands on this campaign page.</li>
+          <li>Visitor reviews the offer and menu or shop options.</li>
+          <li>Visitor submits the lead capture form.</li>
+          <li>Confirmation message provides evidence of conversion.</li>
+        </ol>
+        <a class="btn btn-dark" href="{% url 'core:contact' %}?interest=campaign">Complete Sign-Up Form</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="promo-strip promo-strip-dark" aria-label="Campaign call to action">
+  <div class="inner promo-strip-inner">
+    <div class="promo-strip-copy">
+      <span class="promo-badge"><i class="fa-solid fa-gift" aria-hidden="true"></i> Campaign Bonus</span>
+      <h2>Book catering or meal boxes this weekend</h2>
+      <p>Connect your social campaign click-through to a real enquiry flow - no payment backend required.</p>
+    </div>
+    <div class="promo-strip-actions">
+      <a class="btn btn-primary" href="{% url 'core:menu' %}">Browse Menu</a>
+      <a class="btn btn-secondary" href="{% url 'core:contact' %}?interest=campaign">Enquire Now</a>
+    </div>
+  </div>
+</section>
+{% endblock %}

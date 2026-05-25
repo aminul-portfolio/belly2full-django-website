@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Blog & Content | Belly 2 Full{% endblock %}
+{% block content %}
+<section class="page-hero" aria-label="Blog and content page header">
+  <h1>Blog &amp; Content</h1>
+  <p>Content marketing evidence for the Belly 2 Full digital customer journey.</p>
+</section>
+<section class="section menu-preview" aria-label="Marketing content">
+  <div class="inner">
+    <div class="text-center">
+      <span class="section-tag">Digital Marketing Content</span>
+      <h2 class="section-title">Campaign-supporting content</h2>
+      <p class="section-sub">These content pieces demonstrate how the website supports awareness, interest, and action.</p>
+    </div>
+    <div class="preview-grid">
+      {% for post in blog_posts %}
+      <article class="preview-card">
+        <img src="{% static post.image %}" alt="{{ post.title }}">
+        <div class="preview-card-body">
+          <span class="mini-badge">{{ post.tag }} - {{ post.date }}</span>
+          <h3>{{ post.title }}</h3>
+          <p>{{ post.summary }}</p>
+          <a class="preview-link" href="{% url 'core:campaign' %}">Connect to campaign <i class="fa-solid fa-arrow-right fa-xs" aria-hidden="true"></i></a>
+        </div>
+      </article>
+      {% endfor %}
+      <article class="preview-card lead-magnet-card">
+        <img src="{% static 'images/shop-catering-pack.jpg' %}" alt="Free catering planning checklist lead magnet">
+        <div class="preview-card-body">
+          <span class="mini-badge">Lead magnet mock-up</span>
+          <h3>Free Catering Planning Checklist</h3>
+          <p>A downloadable-style mock lead magnet to support email capture and campaign evidence.</p>
+          <a class="preview-link" href="{% url 'core:contact' %}?interest=newsletter">Request checklist <i class="fa-solid fa-arrow-right fa-xs" aria-hidden="true"></i></a>
+        </div>
+      </article>
+    </div>
+    <p class="text-center" style="margin-top:2.5rem">
+      <a class="btn btn-dark" href="{% url 'core:campaign' %}">View Launch Campaign</a>
+      <a class="btn btn-outline" href="{% url 'core:contact' %}?interest=newsletter" style="margin-left:.75rem">Join Mailing List</a>
+    </p>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Contact & Sign Up | Belly 2 Full{% endblock %}
+{% block content %}
+<section class="page-hero" aria-label="Contact page header">
+  <h1>Contact &amp; Sign Up</h1>
+  <p>Send an enquiry, join the campaign, or request information about food, catering, and mock shop orders.</p>
+</section>
+
+<section class="section contact-section">
+  <div class="inner contact-grid">
+    <div>
+      <span class="section-tag">Find Us</span>
+      <h2 class="section-title">We&rsquo;d love to hear from you</h2>
+      <p style="color:var(--text-muted);margin-bottom:2rem">This CRM-style lead capture form supports the assignment requirement for customer data collection and campaign follow-up evidence.</p>
+      <div class="contact-detail"><div class="contact-detail-icon" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></div><div class="contact-detail-text"><strong>Address</strong><p>Unit 62 Lovelace, Wood Green, London N22 5PE</p></div></div>
+      <div class="contact-detail"><div class="contact-detail-icon" aria-hidden="true"><i class="fa-solid fa-envelope"></i></div><div class="contact-detail-text"><strong>Email</strong><p><a href="mailto:info@belly2fulllondon.com">info@belly2fulllondon.com</a></p></div></div>
+      <div class="contact-detail"><div class="contact-detail-icon" aria-hidden="true"><i class="fa-solid fa-phone"></i></div><div class="contact-detail-text"><strong>Phone</strong><p><a href="tel:07956466510">07956 466 510</a></p></div></div>
+      <div class="map-placeholder" role="img" aria-label="Map placeholder - Unit 62 Lovelace, Wood Green, London N22 5PE"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i><p>Unit 62 Lovelace, Wood Green<br>London N22 5PE</p></div>
+    </div>
+    <div>
+      <span class="section-tag">Lead Capture</span>
+      <h2 class="section-title">Enquiry form</h2>
+      {% if messages %}{% for message in messages %}<div class="form-success django-visible" role="alert" aria-live="polite"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> {{ message }}</div>{% endfor %}{% endif %}
+      <form class="contact-form" id="djangoContactForm" method="post" novalidate aria-label="Contact and sign-up form">
+        {% csrf_token %}
+        <div class="form-row">
+          <div class="form-group"><label for="{{ form.name.id_for_label }}">Your Name <span aria-hidden="true">*</span></label>{{ form.name }}{% if form.name.errors %}<span class="field-error" role="alert">{{ form.name.errors|striptags }}</span>{% endif %}</div>
+          <div class="form-group"><label for="{{ form.email.id_for_label }}">Your Email <span aria-hidden="true">*</span></label>{{ form.email }}{% if form.email.errors %}<span class="field-error" role="alert">{{ form.email.errors|striptags }}</span>{% endif %}</div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label for="{{ form.phone.id_for_label }}">Phone Number</label>{{ form.phone }}{% if form.phone.errors %}<span class="field-error" role="alert">{{ form.phone.errors|striptags }}</span>{% endif %}</div>
+          <div class="form-group"><label for="{{ form.interest.id_for_label }}">Product / Service Interest <span aria-hidden="true">*</span></label>{{ form.interest }}{% if form.interest.errors %}<span class="field-error" role="alert">{{ form.interest.errors|striptags }}</span>{% endif %}</div>
+        </div>
+        <div class="form-group"><label for="{{ form.message.id_for_label }}">Your Message <span aria-hidden="true">*</span></label>{{ form.message }}{% if form.message.errors %}<span class="field-error" role="alert">{{ form.message.errors|striptags }}</span>{% endif %}</div>
+        <div class="form-group consent-check"><label>{{ form.consent }} <span>I agree to be contacted about this enquiry.</span></label>{% if form.consent.errors %}<span class="field-error" role="alert">{{ form.consent.errors|striptags }}</span>{% endif %}</div>
+        <p class="form-note">Fields marked <span aria-hidden="true">*</span><span class="sr-only">with an asterisk</span> are required. This is a simple Django lead capture form for university evidence.</p>
+        <button class="btn btn-primary" type="submit" style="width:100%;font-size:1rem;padding:1rem"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Send Enquiry</button>
+      </form>
+    </div>
+  </div>
+</section>
+{% endblock %}
