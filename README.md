@@ -17,7 +17,6 @@ Premium Django website for **Belly 2 Full**, aligned with the Digital Business a
 
 ## Local setup
 ```bash
-cd belly2full
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
@@ -26,13 +25,22 @@ python manage.py collectstatic --no-input
 python manage.py runserver
 ```
 
+## GitHub repository
+https://github.com/aminul-portfolio/belly2full-django-website
+
 ## Render deployment
-1. Push project to GitHub.
-2. Create a Render Web Service.
-3. Connect the GitHub repository.
-4. Render uses `render.yaml`.
-5. Build command: `./build.sh`
-6. Start command: `gunicorn config.wsgi:application`
+1. Sign in to [Render](https://render.com).
+2. Click **New +** → **Blueprint**.
+3. Connect the GitHub repo: `aminul-portfolio/belly2full-django-website`.
+4. Render reads `render.yaml` from the repo root.
+5. Confirm and apply the blueprint.
+
+**Build command:** `bash build.sh`  
+**Start command:** `gunicorn config.wsgi:application`
+
+Render sets `DEBUG=False`, generates `SECRET_KEY`, and provides `RENDER_EXTERNAL_HOSTNAME` automatically.
+
+After deploy, open your `*.onrender.com` URL and verify home, menu, drinks, contact, and static images load.
 
 ## Final food images
 
